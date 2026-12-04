@@ -3,7 +3,7 @@ from fastapi import FastAPI, HTTPException
 app = FastAPI(title="Библиотека")
 
 books = [
-    {"id": 1, "title": "Маленький принц", "author": "Антуан де Сент-Экзюпери"},
+    {"id": 1, "title": "Маленький принц", "author": "Антуан де Сент-Экзюпери", "genre": "сказка"},
     {"id": 2, "title": "Мастер и Маргарита", "author": "Михаил Булгаков"},
 ]
 
